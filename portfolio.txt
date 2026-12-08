@@ -1,0 +1,7 @@
+STOCK PORTFOLIO REPORT
+AAPL | Quantity: 10 | Value: $1800
+TSLA | Quantity: 5 | Value: $1250
+GOOGL | Quantity: 8 | Value: $1120
+MSFT | Quantity: 2 | Value: $840
+
+Total Investment: $5010
